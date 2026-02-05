@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Result 🎉</title></head>
+<body>
+<h2>Exam Result 🎓</h2>
+<p>Score: {{ data[0] }} 🧮</p>
+<p>Percentage: {{ data[1] }} % 📊</p>
+<p>Status: <b>{{ data[2] }}</b></p>
+{% if data[2] == 'Pass' %}
+    <h3>🎉 Congratulations! You Passed 🎉</h3>
+{% else %}
+    <h3>❌ Better Luck Next Time</h3>
+{% endif %}
+<a href="/logout">Logout 🚪</a>
+</body>
+</html>

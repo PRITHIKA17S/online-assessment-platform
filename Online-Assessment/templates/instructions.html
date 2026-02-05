@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>Instructions 📋</title></head>
+<body>
+<h2>Welcome to the Online Exam 📝</h2>
+<p>Hi <b>{{ session.get('username', 'Student') }}</b>!</p>
+<ul>
+    <li>🔹 You have 5 questions.</li>
+    <li>🔹 Each correct answer gives 1 point.</li>
+    <li>🔹 No negative marking ❌</li>
+    <li>🔹 Once submitted, exam cannot be retaken 🚫</li>
+</ul>
+<form action="/exam" method="GET">
+    <button type="submit">Start Exam 🚀</button>
+</form>
+<a href="/logout">Logout 🚪</a>
+</body>
+</html>
